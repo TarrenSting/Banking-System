@@ -15,12 +15,10 @@ a domain model with a Bank facade, and MySQL storage through DAO classes.
 
 ## Run in GitHub Codespaces
 
-1. On GitHub: **Code > Codespaces > Create codespace on main**. The first start takes a few
-   minutes: it installs Java 21, Maven, a desktop and a MySQL 8.4 server (password `bank123`).
-2. In the terminal: `mvn javafx:run`
-3. Open the **Ports** tab, click the globe next to port **6080** and log in with password `bank123`.
+1. In the terminal: cd /workspaces/Banking-System then  `mvn javafx:run`
+2. Open the **Ports** tab, click the globe next to port **6080** and log in with password `bank123`.
    The Banking System window appears in that browser desktop.
-4. Tests: `mvn test`
+3. Tests: `mvn test`
 
 The login screen says "Connected to the MySQL database." when MySQL is working.
 
